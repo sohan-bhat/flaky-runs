@@ -1,0 +1,45 @@
+project,test,plain runs failed of 12,strategies failed,found by
+apache/commons-exec,org.apache.commons.exec.DefaultExecutorTest#testExecuteAsync,0,S9,ChaosAPI
+apache/commons-exec,org.apache.commons.exec.DefaultExecutorTest#testExecuteAsyncWithError,0,S9,ChaosAPI
+apache/commons-exec,org.apache.commons.exec.DefaultExecutorTest#testExecuteAsyncWithNonExistingApplication,0,S9,ChaosAPI
+apache/commons-exec,org.apache.commons.exec.DefaultExecutorTest#testExecuteAsyncWithProcessDestroyer,0,S9,ChaosAPI
+apache/commons-exec,org.apache.commons.exec.DefaultExecutorTest#testExecuteAsyncWithTimelyUserTermination,0,S9,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario0,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario1,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario2,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario3,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario4,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario5,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario6,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario7,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario8,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectBlockingScenario9,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario0,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario1,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario2,1,S11 combined,rerun and ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario3,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario4,1,S11 combined,rerun and ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario5,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario6,1,S11 combined,rerun and ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario7,1,S11 combined,rerun and ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario8,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue256Test#runReconnectScenario9,2,S11 combined,rerun and ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue580Test#runCloseBlockingTestScenario4,0,S3,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue661Test#initializationError,12,S1 S2 S3 S4 S5 S6 S7 S8 S9 S10 S11 combined,fails in every plain run
+tootallnate/java-websocket,org.java_websocket.issues.Issue677Test#testIssue,1,,rerun
+tootallnate/java-websocket,org.java_websocket.issues.Issue713Test#testIssue,0,S11 combined,ChaosAPI
+tootallnate/java-websocket,org.java_websocket.issues.Issue732Test#testIssue,0,S11 combined,ChaosAPI
+jknack/handlebars.java,com.github.jknack.handlebars.HumanizeHelperTest#binaryPrefix,0,S7 combined,ChaosAPI
+jknack/handlebars.java,com.github.jknack.handlebars.HumanizeHelperTest#camelize,0,S7 combined,ChaosAPI
+jknack/handlebars.java,com.github.jknack.handlebars.HumanizeHelperTest#formatPercent,0,S7 combined,ChaosAPI
+jknack/handlebars.java,com.github.jknack.handlebars.HumanizeHelperTest#metricPrefix,0,S7 combined,ChaosAPI
+jknack/handlebars.java,com.github.jknack.handlebars.HumanizeHelperTest#naturalTime,0,S9,ChaosAPI
+jknack/handlebars.java,com.github.jknack.handlebars.StringHelpersTest#stringDecimalFormat,0,S7 combined,ChaosAPI
+jknack/handlebars.java,org.apache.maven.surefire.junit4.JUnit4Provider#com.github.jknack.handlebars.springmvc.MessageSourceHelperTest,12,S1 S2 S3 S4 S5 S6 S7 S8 S9 S10 S11 combined,fails in every plain run
+ninjaframework/ninja,controllers.ApplicationControllerTest#testThatHomepageWorks,2,S6 combined,rerun and ChaosAPI
+zxing/zxing,com.google.zxing.aztec.encoder.EncoderTest#testAztecWriter,1,S2,rerun and ChaosAPI
+zxing/zxing,com.google.zxing.common.reedsolomon.ReedSolomonTestCase#testAztec,0,S1 combined,ChaosAPI
+zxing/zxing,com.google.zxing.common.reedsolomon.ReedSolomonTestCase#testDataMatrix,0,S1 combined,ChaosAPI
+zxing/zxing,com.google.zxing.common.reedsolomon.ReedSolomonTestCase#testQRCode,0,S1 combined,ChaosAPI
+zxing/zxing,com.google.zxing.pdf417.decoder.ec.ErrorCorrectionTestCase#testMaxErrors,0,S1 combined,ChaosAPI
+zxing/zxing,com.google.zxing.pdf417.decoder.ec.ErrorCorrectionTestCase#testTooManyErrors,0,S1 combined,ChaosAPI

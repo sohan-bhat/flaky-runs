@@ -1,0 +1,3 @@
+#Test-Name,Location[delay]
+com.github.davidmoten.rx2.flowable.TransformersTest#testBufferMaxCountAndTimeoutAsyncCountWins,io/reactivex/internal/schedulers/ScheduledRunnable/call(ScheduledRunnable/java[6400]
+com.github.davidmoten.rx2.flowable.TransformersTest#testBufferMaxCountAndTimeoutAsyncCountWins,io/reactivex/internal/operators/flowable/FlowableFromArray$ArraySubscription/fastPath(FlowableFromArray/java[200]

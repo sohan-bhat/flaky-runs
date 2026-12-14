@@ -1,0 +1,2 @@
+#Test-Name,Boundary-Point,Barrier-Point,Threshold
+com.github.davidmoten.rx2.flowable.TransformersTest#testBufferMaxCountAndTimeoutAsyncCountWins,io/reactivex/internal/schedulers/ScheduledRunnable#57-io/reactivex/internal/schedulers/ScheduledRunnable#57[6400],com.github.davidmoten.rx2.flowable.TransformersTest#267,1

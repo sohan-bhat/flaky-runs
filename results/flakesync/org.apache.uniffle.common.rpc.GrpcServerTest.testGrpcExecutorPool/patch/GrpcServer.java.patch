@@ -1,0 +1,29 @@
+--- common/src/main/java/org/apache/uniffle/common/rpc/GrpcServer.java.orig	2026-12-14 00:31:43
++++ common/src/main/java/org/apache/uniffle/common/rpc/GrpcServer.java	2026-12-14 00:31:43
+@@ -47,6 +47,11 @@
+ 
+ public class GrpcServer implements ServerInterface {
+ 
++
++  private static volatile int numExecutions;
++
++  public static void resetExecutions() { numExecutions = 0; }
++  public static int getExecutedStatus() { return numExecutions; }
+   private static final Logger LOG = LoggerFactory.getLogger(GrpcServer.class);
+ 
+   private Server server;
+@@ -155,6 +160,7 @@
+     @Override
+     protected void beforeExecute(Thread t, Runnable r) {
+       grpcMetrics.incGauge(GRPCMetrics.GRPC_SERVER_EXECUTOR_ACTIVE_THREADS_KEY);
++      numExecutions++;
+       grpcMetrics.setGauge(
+           GRPCMetrics.GRPC_SERVER_EXECUTOR_BLOCKING_QUEUE_SIZE_KEY, getQueue().size());
+       super.beforeExecute(t, r);
+@@ -211,4 +217,4 @@
+   public int getPort() {
+     return listenPort;
+   }
+-}
++}
+\ No newline at end of file

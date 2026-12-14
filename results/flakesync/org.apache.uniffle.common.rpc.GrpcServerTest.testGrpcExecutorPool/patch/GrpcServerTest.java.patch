@@ -1,0 +1,20 @@
+--- common/src/test/java/org/apache/uniffle/common/rpc/GrpcServerTest.java.orig	2026-12-14 00:31:43
++++ common/src/test/java/org/apache/uniffle/common/rpc/GrpcServerTest.java	2026-12-14 00:31:43
+@@ -42,6 +42,7 @@
+ 
+   @Test
+   public void testGrpcExecutorPool() throws Exception {
++    org.apache.uniffle.common.rpc.GrpcServer.resetExecutions();
+     GRPCMetrics grpcMetrics = GRPCMetrics.getEmptyGRPCMetrics();
+     grpcMetrics.register(new CollectorRegistry(true));
+     GrpcServer.GrpcThreadPoolExecutor executor =
+@@ -68,6 +69,9 @@
+             countDownLatch.countDown();
+           });
+     }
++    while (org.apache.uniffle.common.rpc.GrpcServer.getExecutedStatus() < 1) {
++        Thread.yield();
++    }
+ 
+     Thread.sleep(120);
+     double activeThreads =

@@ -1,0 +1,2 @@
+#Test-Name,Boundary-Point,Barrier-Point,Threshold
+nl.nlighten.prometheus.tomcat.TomcatServletMetricsFilterTest#testServletRequestMetrics,nl/nlighten/prometheus/tomcat/TomcatServletMetricsFilter#118-nl/nlighten/prometheus/tomcat/TomcatServletMetricsFilter#118[100],nl.nlighten.prometheus.tomcat.TomcatServletMetricsFilterTest#30,1

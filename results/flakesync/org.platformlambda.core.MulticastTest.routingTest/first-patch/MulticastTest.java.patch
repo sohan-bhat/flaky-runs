@@ -1,0 +1,20 @@
+--- system/platform-core/src/test/java/org/platformlambda/core/MulticastTest.java.orig	2026-12-13 23:27:17
++++ system/platform-core/src/test/java/org/platformlambda/core/MulticastTest.java	2026-12-13 23:27:17
+@@ -44,6 +44,7 @@
+ 
+     @Test
+     public void routingTest() throws IOException, InterruptedException {
++        org.platformlambda.core.system.EventEmitter.resetExecutions();
+         final EventEmitter po = EventEmitter.getInstance();
+         final String[] targets = {"v1.hello.service.1", "v1.hello.service.2"};
+         final String TEXT = "ok";
+@@ -62,6 +63,9 @@
+         final BlockingQueue<Boolean> bench = new ArrayBlockingQueue<>(1);
+         platform.waitForProvider("v1.hello.world", 5).onSuccess(bench::offer);
+         boolean available = Boolean.TRUE.equals(bench.poll(5, TimeUnit.SECONDS));
++        while (org.platformlambda.core.system.EventEmitter.getExecutedStatus() < 1) {
++            Thread.yield();
++        }
+         Assert.assertTrue(available);
+         for (String t: targets) {
+             platform.registerPrivate(t, f, 1);
